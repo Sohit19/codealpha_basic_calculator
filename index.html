@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="display">
+        <div id="expression" class="expression">0</div>
+        <div id="result" class="result"></div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn util" data-action="clear">C</button>
+        <button class="btn util" data-action="back">⌫</button>
+        <button class="btn util" data-action="sign">±</button>
+        <button class="btn op" data-val="÷">÷</button>
+
+        <button class="btn" data-val="7">7</button>
+        <button class="btn" data-val="8">8</button>
+        <button class="btn" data-val="9">9</button>
+        <button class="btn op" data-val="×">×</button>
+
+        <button class="btn" data-val="4">4</button>
+        <button class="btn" data-val="5">5</button>
+        <button class="btn" data-val="6">6</button>
+        <button class="btn op" data-val="−">−</button>
+
+        <button class="btn" data-val="1">1</button>
+        <button class="btn" data-val="2">2</button>
+        <button class="btn" data-val="3">3</button>
+        <button class="btn op" data-val="+">+</button>
+
+        <button class="btn zero" data-val="0">0</button>
+        <button class="btn" data-action="dot">.</button>
+        <button class="btn equals" data-action="equals">=</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

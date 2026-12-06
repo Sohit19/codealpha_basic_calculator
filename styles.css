@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #14171d;
+  color: #f4f6f9;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 340px;
+  background: #1d212a;
+  border: 1px solid #2c323f;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.display {
+  background: #12151b;
+  border: 1px solid #262b36;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  min-height: 98px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.expression {
+  width: 100%;
+  text-align: right;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.expression::-webkit-scrollbar {
+  display: none;
+}
+
+.expression.small {
+  font-size: 1.45rem;
+}
+
+.expression.error {
+  color: #ff6b6b;
+  font-size: 1.35rem;
+}
+
+.result {
+  min-height: 22px;
+  width: 100%;
+  text-align: right;
+  font-size: 1rem;
+  color: #ff9838;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.result.muted {
+  color: #8a94a6;
+}
+
+.result.error {
+  color: #ff6b6b;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  height: 58px;
+  border: none;
+  border-radius: 14px;
+  background: #272c37;
+  color: #f4f6f9;
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s ease, transform 0.08s ease;
+}
+
+.btn:hover {
+  background: #313745;
+}
+
+.btn:active,
+.btn.pressed {
+  transform: scale(0.96);
+  background: #3b4252;
+}
+
+.btn.util {
+  background: #323846;
+  color: #d7dee9;
+  font-size: 1.1rem;
+}
+
+.btn.util:hover {
+  background: #3c4354;
+}
+
+.btn.op {
+  background: #2d251e;
+  color: #ff9838;
+  font-size: 1.4rem;
+}
+
+.btn.op:hover {
+  background: #3b2f24;
+}
+
+.btn.equals {
+  background: #f97316;
+  color: #ffffff;
+  font-size: 1.4rem;
+}
+
+.btn.equals:hover {
+  background: #fb842d;
+}
+
+.btn.equals:active,
+.btn.equals.pressed {
+  background: #ea660c;
+}
+
+.btn.zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 24px;
+}
